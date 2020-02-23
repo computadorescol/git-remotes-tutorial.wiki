@@ -1,0 +1,1 @@
+el manual del usuario es un area importante de la aplicacion ya que muchas personas que van a interactuar se van a beneficiar de estos conceptos. es el  punto donde se ingresa a lo que el site puede hacer, inicialmente para los site manager que son los que van a configurar el site a su medida.
