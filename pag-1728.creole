@@ -2,6 +2,8 @@ min 9:30
 also , we have our simbolic HEAD pointer which tell us we have the master branch checked.
 in addition to local pointers or references we have something new ORIGIN/MASTER, ORIGIN/HEAD 
 ORIGIN/MASTER is a specialized branch it is called REMOTE-TRACKING branch.
+
+
 ORIGIN is the default name of repo in GitHub.
 MASTER is the name of branch.
 
