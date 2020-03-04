@@ -88,12 +88,12 @@ que Git propone es
 
 5. luego de que tiene el output de ese fetch lo agrega a su LOCAL environment. para asi tener los commits de 
 
-betty _mas_ los cambios que BOB ha hecho.
+      betty **_mas_** los cambios que BOB ha hecho.
 
 6. ya con esto listo, procede a hacer un Pull Request (PR) desde el FORK, el github. esa es la manera que Git 
 
-propone para que BOB pueda hacer cambios en el repositorio de betty.
+    propone para que BOB pueda hacer cambios en el repositorio de betty.
 
-fin de mi apunte ]
+    fin de mi apunte ]
 
   
