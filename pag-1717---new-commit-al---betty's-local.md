@@ -4,7 +4,7 @@ ahora para efectos del ejercicio agregamos un new commit to betty's master branc
 
 nos vamos al LOCAL development de betty 
 
-(betty) git status
+**(betty) git status**
 
 output 
 
@@ -14,7 +14,7 @@ your branch is up -to-date with ORIGIN/MASTER
 
 untracked files 
 
-    S2
+**    S2**
 
 fin output
 
@@ -29,6 +29,7 @@ y con el comando graph
 **netauto(betty) graph**
 
 output 
+
 38c4f6b   (HEAD->master) added S2
 
 a4472a1 (  ORIGIN/MASTER, ORIGIN/HEAD) new managment ip
