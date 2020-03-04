@@ -8,16 +8,19 @@ en el LOCAL de betty , no sabe que hay un nuevo file . un nuevo commit.
 
 vamos al LOCAL  de betty  a ver ..
 
-> netauto(betty)$ git status> 
+> **netauto(betty)$ git status**> 
 
 y aqui viene lo bueno..
 
 output:
+
 on branch master
 
 your branch is up to date. with ORIGIN/MASTER
 
 NOTHING TO COMMIT.
+
+fin output
 
 El output dice que betty esta al dia , updated, pero nosotros SABEMOS QUE NO ES ASI,
 
@@ -25,7 +28,7 @@ porque se creó el file S1.
 
 Pero más aún, el comando GRAPH  también nos engaña , o esta equivocado.
 
-`netauto(betty)$ graph`
+**`netauto(betty)$ graph`**
 
 output:
 
