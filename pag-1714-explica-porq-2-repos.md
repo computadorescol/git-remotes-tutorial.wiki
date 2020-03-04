@@ -82,7 +82,9 @@ que Git propone es
 
 4. pero , ademas  BOB necesita conocer que commits se han hecho en el remoto de betty, este es el UPSTREAM ,
 
-   entonces, debe agregar este repo , para  eso el comando **git remote add upstream git@github.com:betty-remote/netauto.git ** y  desde alli hacer **git fetch**.
+   entonces, debe agregar este repo , para  eso el comando ****git remote add upstream git@github.com:betty-**
+
+   **remote/netauto.git **** y  desde alli hacer **git fetch**.
 
 5. luego de que tiene el output de ese fetch lo agrega a su LOCAL environment. para asi tener los commits de 
 
