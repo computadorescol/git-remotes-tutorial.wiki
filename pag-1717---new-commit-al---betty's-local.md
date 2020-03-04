@@ -29,9 +29,22 @@ y con el comando graph
 **netauto(betty) graph**
 
 output 
+38c4f6b   (HEAD->master) added S2
 
+a4472a1 (  ORIGIN/MASTER, ORIGIN/HEAD) new managment ip
+
+fe224fd create S1
+
+f8ac0bc initial commit
 
 fin output
+
+
+aqui vemos que betty's  LOCAL master branch has moved up.
+
+vemos que la branch master en LOCAL environment de betty esta 1 commit adelante. arriba.
+
+entonces podemos hacer un push hacia el repo de betty en github. desde LOCAL al Github (remote)
 
 
 
