@@ -58,7 +58,7 @@ y alli está el commit 38c4f6b .
 
 entonces al comparar los repos , observamos que tanto el LOCAL DE BOB Y el FORK de BOB , remote , en github 
 
-no tienen  el commit 38c4f6b , y por lo tanto estan_** out of sync **_from betty's github repo.
+no tienen  el commit 38c4f6b , y por lo tanto estan **out of sync** from betty's github repo.
 
 recordemos que all principio  de esta pagina hacemos un git fetch upstream , es decir, nos traemos los commits 
 
