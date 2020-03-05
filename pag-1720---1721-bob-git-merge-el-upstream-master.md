@@ -13,6 +13,22 @@ al LOCAL master de BOB
 min 24:27
 
 **netauto(bob) git merge upstream/master**
+output
+updating a4472a1...38c4f6b
+
+fast-forward  
+
+s2  ¬ 10 ++++++
+
+1 file changed, 10 insertions
+
+create mode 100644
+
+fin output
+
+
+
+
 
 y luego verificamos con graph
 
