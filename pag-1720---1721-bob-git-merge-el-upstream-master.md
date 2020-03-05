@@ -98,7 +98,7 @@ aqui observamos que los 3 repos estan **sync** , que son :
 
      origin/master     , que es el FORK
 
-     origin /HEAD      , que es el LOCAL
+     origin /HEAD      , que es el.... (explicar esto)
 
 el HEAD->master nos indica que el apuntador, el cursor, esta en la branch MASTER del LOCAL.
 
