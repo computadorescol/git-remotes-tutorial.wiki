@@ -76,6 +76,17 @@ ahora, hacemos un graph
 
 **netauto(bob) GRAPH**
 
+output
+
+38c4f6b (HEAD->master , upstream/master, origin/master, origin/head ) S2
+
+a4472a1     new managment ip
+
+fe224fd     create S1
+
+f8ac0bc      initial commit
+
+fin output
 
 
 
