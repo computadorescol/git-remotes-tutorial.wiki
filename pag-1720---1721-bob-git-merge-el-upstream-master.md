@@ -88,6 +88,18 @@ f8ac0bc      initial commit
 
 fin output
 
+todo esto en una sola linea.
+
+aqui observamos que los 3 repos estan **sync** , que son : 
+
+     upstream/master   ,  el remoto de betty
+
+     origin/master     , que es el FORK
+
+     origin /HEAD      , que es el LOCAL
+
+el HEAD->master nos indica que el apuntador, el cursor, esta en la branch MASTER del LOCAL.
+
 
 
 
