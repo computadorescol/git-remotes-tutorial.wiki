@@ -13,7 +13,9 @@ al LOCAL master de BOB
 min 24:27
 
 **netauto(bob) git merge upstream/master**
+
 output
+
 updating a4472a1...38c4f6b
 
 fast-forward  
