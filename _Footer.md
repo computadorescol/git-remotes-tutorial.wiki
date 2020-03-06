@@ -1,1 +1,1 @@
-continua en pag 1727
+fin del tutorial " Git --introduction to remotes  "
