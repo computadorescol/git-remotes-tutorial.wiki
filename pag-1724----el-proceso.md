@@ -57,7 +57,19 @@ y vamos al comando alias graph
 
 netauto(bob)graph
 
+output
 
+9706c62  (HEAD->editS2)  update S2
+
+38c4f6b (  upstream/master, origin/master, origin/HEAD, master ) add S2
+
+a4472a1 (, origin/master, origin/head) new managment ip
+
+fe224fd create S1
+
+f8ac0bc initial commit
+
+fin output
 
 
 
