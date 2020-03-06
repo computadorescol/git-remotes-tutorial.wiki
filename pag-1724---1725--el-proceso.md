@@ -2,11 +2,11 @@ ya planteado el escenario vamos al LOCAL DE  BOB.
 
 creamos la nueva branch 
 
-netauto(bob)  git checkout -b "edit-S2"
+**netauto(bob)  git checkout -b "edit-S2"**
 
 y vemos todas las branch que tiene BOB 
 
-git branch 
+**netauto(bob) git branch **
 
 output
 
@@ -19,7 +19,7 @@ vemos la nueva branch "edit-S2" y nota : este comando git branch no muestra las 
 
 para ver los LOCAL y REMOTE tracking branch usamos el comando git branch -a 
 
-netauto(bob) git branch -a 
+**netauto(bob) git branch -a **
 
 output
 
@@ -31,7 +31,7 @@ remotes/upstream/master
 
 si solo se quiere ver los remotes branch usamos el comando git branch -R
 
-netauto(bob) git branch -R 
+**netauto(bob) git branch -R **
 
 output 
 
@@ -55,15 +55,15 @@ se hace el git add y luego git commit (no lo escribo porque ya sabemos )
 
 y vamos al comando alias graph
 
-netauto(bob)graph
+**netauto(bob) graph**
 
 output
 
-9706c62  (HEAD->editS2)  update S2
+9706c62  ( HEAD -> editS2 )  update S2
 
 38c4f6b (  upstream/master, origin/master, origin/HEAD, master ) add S2
 
-a4472a1 (, origin/master, origin/head) new managment ip
+a4472a1 ( origin/master, origin/head) new managment ip
 
 fe224fd create S1
 
@@ -71,6 +71,7 @@ f8ac0bc initial commit
 
 fin output
 
+with this output command graph , we see our NEW commit and our NEW branch pointing to that commit.
 
 
 
