@@ -2,6 +2,8 @@ min 10:59
 
 ahora creamos un file llamado S1 en el remote de betty en GitHub
 
+ojo con esto, betty hace una modificacion, crea un nuwvo file el S1
+
 que pasa ahora?
 
 en el LOCAL de betty , no sabe que hay un nuevo file . un nuevo commit.
