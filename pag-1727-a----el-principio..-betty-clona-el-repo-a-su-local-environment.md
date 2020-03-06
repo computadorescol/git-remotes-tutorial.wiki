@@ -14,7 +14,11 @@ min 7:26
 
 y como resultado  de esta operacion ya quedó listo el primer Git Remote. 
 
-[mi apunte: porque? porque al hacer el       git clone se creo el origin/master ]
+[mi apunte: porque? porque al hacer el       git clone se creo el origin/master y 
+
+la palabra origin , indica o significa que hay un folder desde donde se origina el LOCAL Y
+
+se le dá el nombre de ORIGIN, como está en un server lejano se le dice que es un remote.]
 
 min 8:19 con git remote muestra los remotes que betty tiene hasta ahora
 
