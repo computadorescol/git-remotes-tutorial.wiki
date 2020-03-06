@@ -25,4 +25,3 @@ in other words, our LOCAL repository  is in sync with our remote reposi
 
 tory named ORIGIN,
 
-[[https://www.youtube.com/watch?v=Gg4bLk8cGNo&t=805s|tutorial remotes]]
