@@ -36,6 +36,8 @@ output:
 
  `f8ac0bc (HEAD->master, origin/master, origin/HEAD ) initial commit`
 
-es decir, nos dice que esta al dia.
+es decir, nos dice que esta al dia , porque HEAD->master y  origin/master estan en la misma lineas,
+
+en el mismo commit f8ac0bc .
 
 
