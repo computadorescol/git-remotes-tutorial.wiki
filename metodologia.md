@@ -13,7 +13,7 @@ pagina del cuaderno citado.
 
 asi será mas fácil para mi buscar mis notas y al mismo tiempo ver el video tutorial.
 
-Para iniciar el tutorial , por favor, dirigirse a la pagina 1727 , con el titulo "inicia el proceso" , que es 
+Para iniciar el tutorial , por favor, dirigirse a la pagina 1727 , con el titulo "betty clona el repo" , que es 
 
 alli donde comienza el video, e ir hasta la pag 1735 y luego regresar  a la pag 1713 a la pag 1726 .
 
