@@ -27,7 +27,9 @@ netauto(betty)$ ls
 
       output
 
-readme.md      S1
+    Readme.md    
+
+    S1
 
      fin output
 
