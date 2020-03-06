@@ -6,6 +6,9 @@ para hallar el estado **real**  y estar actualizados usamos  el comando GIT FETC
 
 **netauto(betty)$ git fetch origin**
 
+el comando fetch encuentra un nuevo commit y lo descarga asi :
+  
+
 output:
 
 >remote counting objects,3. done.
