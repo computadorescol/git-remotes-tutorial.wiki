@@ -1,1 +1,1 @@
-fin del tutorial " Git --introduction to remotes  "
+ tutorial " Git --introduction to remotes  "
