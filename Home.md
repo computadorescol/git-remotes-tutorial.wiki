@@ -1,6 +1,6 @@
-Welcome to the bootstrap4-website-two !
 
-              GitHub Introduction to Remotes..
+
+             ##  GitHub Introduction to Remotes..
 esta es la transcripción del video tutorial named " GitHub Introduction to Remotes " enviado por David Mahler
 del año 2019.
 
