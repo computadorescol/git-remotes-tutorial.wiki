@@ -15,3 +15,6 @@ hacer, inicialmente para los site manager que son los que van a configurar el si
   whole  This command can be performed multiple times before a commit. It only adds the content of the 
 
    specified file(s) at the time the add command is run.
+
+
+## git-commit -m " escribir mensaje "              Record changes to the repository
