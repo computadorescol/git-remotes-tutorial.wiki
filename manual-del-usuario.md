@@ -4,9 +4,9 @@ interactuar se van a beneficiar de estos conceptos. es el  punto donde se ingres
 
 hacer, inicialmente para los site manager que son los que van a configurar el site a su medida.
 
-          ## conceptos basicos de Git ..
+          ### conceptos basicos de Git ..
 
-### **git-add** - Add file contents to the index
+git-add - Add file contents to the index
 
     This command updates the index using the current content found in the working tree, to prepare the
 
