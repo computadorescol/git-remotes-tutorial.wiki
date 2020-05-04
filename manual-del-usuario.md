@@ -6,7 +6,7 @@ hacer, inicialmente para los site manager que son los que van a configurar el si
 
            ### conceptos basicos de Git ..
 
-git-add - Add file contents to the index
+**git-add** - Add file contents to the index
 
     This command updates the index using the current content found in the working tree, to prepare the
 
@@ -17,4 +17,4 @@ git-add - Add file contents to the index
    specified file(s) at the time the add command is run.
 
 
-## ### git-commit -m " escribir mensaje "              Record changes to the repository
+**git-commit -m " escribir mensaje " **          ...>   Record changes to the repository
