@@ -6,6 +6,8 @@ hacer, inicialmente para los site manager que son los que van a configurar el si
 
            ### conceptos basicos de Git ..
 
+leidos de ..https://git-scm.com/docs/git-commit
+
 **git-add** - Add file contents to the index
 
     This command updates the index using the current content found in the working tree, to prepare the
