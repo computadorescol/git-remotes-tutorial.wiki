@@ -17,4 +17,4 @@ hacer, inicialmente para los site manager que son los que van a configurar el si
    specified file(s) at the time the add command is run.
 
 
-**git-commit -m " escribir mensaje " **          ...>   Record changes to the repository
+`git-commit -m " escribir mensaje "`          ...>   Record changes to the repository
