@@ -10,13 +10,30 @@ leidos de ..https://git-scm.com/docs/git-commit
 
 **git-add** - Add file contents to the index
 
-    This command updates the index using the current content found in the working tree, to prepare the
+This command updates the index using the current content found in the working tree, to prepare the
 
-  content staged for the next commit. It typically adds the current content of existing paths as a    
+content staged for the next commit. It typically adds the current content of existing paths as a    
 
-  whole  This command can be performed multiple times before a commit. It only adds the content of the 
+whole  This command **can be performed multiple times before a commit**. It only adds the content of 
 
-   specified file(s) at the time the add command is run.
+the     specified file(s) at the time the add command is run.
+
+
+
+This command updates the index using the current content found in the working tree, to prepare the 
+
+content staged for the next commit. It typically adds the current content of existing paths as a whole, 
+
+but with some options it can also be used to add content with only part of the changes made to the 
+
+working tree files applied, or remove paths that do not exist in the working tree anymore.
+
+The "index" holds a snapshot of the content of the working tree, and it is this snapshot that is taken 
+
+as the contents of the next commit. Thus after making any changes to the working tree, and before 
+
+running the commit command, you must use the add command to add any new or modified files to the index.
+
 
 
 `git-commit -m " escribir mensaje "`          ...>   Record changes to the repository
