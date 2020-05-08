@@ -27,15 +27,15 @@ leidos de ..https://git-scm.com/docs/git-commit
 
    ....[git remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)(https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)
 
-Showing Your Remotes
+**Showing Your Remotes**
 
      $ git remote -v
 
-Adding Remote Repositories
+**Adding Remote Repositories**
 
    $ git remote add pb https://github.com/paulboone/ticgit
 
-Fetching and Pulling from Your Remotes
+**Fetching and Pulling from Your Remotes**
 
     $ git fetch <remote>
 
@@ -78,7 +78,7 @@ pull generally fetches data from the server you originally cloned from and autom
 
 it into the code you’re currently working on.
 
-Renaming and Removing Remotes
+**Renaming and Removing Remotes**
 
 You can run git remote rename to change a remote’s shortname. For instance, if you want to rename pb to paul, you can do so with git remote rename:
 
