@@ -22,8 +22,7 @@ leidos de ..https://git-scm.com/docs/git-commit
 `git-commit -m " escribir mensaje "`          ...>   Record changes to the repository
 
 
-     [git remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)https://git-scm.com
 
-/book/en/v2/Git-Basics-Working-with-Remotes
+  
 
-    da las pautas para remotes .
+    [[git remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)
