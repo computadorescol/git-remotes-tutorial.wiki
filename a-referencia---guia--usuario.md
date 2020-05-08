@@ -83,8 +83,11 @@ Renaming and Removing Remotes
 You can run git remote rename to change a remote’s shortname. For instance, if you want to rename pb to paul, you can do so with git remote rename:
 
   $ git remote rename pb paul
+
   $ git remote
+
   origin
+
   paul
 
 
