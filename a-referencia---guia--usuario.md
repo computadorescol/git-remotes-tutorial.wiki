@@ -1,7 +1,6 @@
 
 
-(estas lineas son de otra wiki..luego las copio para no borrarlas..continue leyendo ..abajo 
-La guia  del usuario es un area importante de la aplicacion ya que muchas personas que van a 
+(estas lineas son de otra wiki..luego las copio para no borrarlas..continue leyendo ..abajo los conceptos .La guia  del usuario es un area importante de la aplicacion ya que muchas personas que van a 
 interactuar se van a beneficiar de estos conceptos. es el  punto donde se ingresa a lo que el site
  puede  hacer, inicialmente para los site manager que son los que van a configurar el site a su medida.)
 
@@ -78,5 +77,14 @@ master branch (or whatever the default branch is called) on the server you clone
 pull generally fetches data from the server you originally cloned from and automatically tries to merge 
 
 it into the code you’re currently working on.
+
+Renaming and Removing Remotes
+
+You can run git remote rename to change a remote’s shortname. For instance, if you want to rename pb to paul, you can do so with git remote rename:
+
+  $ git remote rename pb paul
+  $ git remote
+  origin
+  paul
 
 
