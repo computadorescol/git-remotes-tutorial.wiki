@@ -111,4 +111,8 @@ You can run git remote rename to change a remote’s shortname. For instance, if
 
   `paul`
 
+**git pull**
 
+Incorporates changes from a remote repository _into_ the current branch. In its default mode, git pull 
+
+is    shorthand for **git fetch** followed by **git merge** FETCH_HEAD.
