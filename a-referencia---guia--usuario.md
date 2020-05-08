@@ -25,4 +25,4 @@ leidos de ..https://git-scm.com/docs/git-commit
 
   
 
-    [[git remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)
+    [git remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)(https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)
