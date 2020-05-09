@@ -134,4 +134,4 @@ Incorporates changes from a remote repository _into_ the current branch. In its 
 
 is    shorthand for **git fetch** followed by **git merge** FETCH_HEAD.
 
-[leer remotes branch](https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
+   bien explicado  en [leer remotes branch](https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
